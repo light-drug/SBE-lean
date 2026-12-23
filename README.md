@@ -1,14 +1,13 @@
 # MathTest
 
-## 常用命令的区别
+## Common commands
 
-在项目根目录（`lakefile.toml` 所在目录）下执行以下命令。
+Run these commands from the project root, where `lakefile.toml` is located.
 
-| 命令 | 作用 |
+| Command | Description |
 | --- | --- |
-| `lake update` | 更新项目依赖及版本锁定文件 `lake-manifest.json` |
-| `lake exe cache get` | 下载 Mathlib 等包预编译缓存 |
-| `lake build` | 编译 `lakefile.toml` 中指定的默认目标 |
-| `lake build SBE` | 编译 `SBE` 库中的所有模块 |
-| `lake env lean SBE/SBE_58.lean` | 在项目环境中单独检查 `SBE/SBE_58.lean` |
-
+| `lake update` | Update project dependencies and the lockfile `lake-manifest.json`. |
+| `lake exe cache get` | Download precompiled files for Mathlib and its supported dependencies. |
+| `lake build` | Build the default targets specified in `lakefile.toml`. |
+| `lake build SBE` | Build all modules in the `SBE` library. |
+| `lake env lean SBE/SBE_58.lean` | Check `SBE/SBE_58.lean` in the project's Lean environment. |
