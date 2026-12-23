@@ -1,13 +1,14 @@
 # MathTest
 
-## GitHub configuration
+## 常用命令的区别
 
-To set up your new GitHub repository, follow these steps:
+在项目根目录（`lakefile.toml` 所在目录）下执行以下命令。
 
-* Under your repository name, click **Settings**.
-* In the **Actions** section of the sidebar, click "General".
-* Check the box **Allow GitHub Actions to create and approve pull requests**.
-* Click the **Pages** section of the settings sidebar.
-* In the **Source** dropdown menu, select "GitHub Actions".
+| 命令 | 作用 |
+| --- | --- |
+| `lake update` | 更新项目依赖及版本锁定文件 `lake-manifest.json` |
+| `lake exe cache get` | 下载 Mathlib 等包预编译缓存 |
+| `lake build` | 编译 `lakefile.toml` 中指定的默认目标 |
+| `lake build SBE` | 编译 `SBE` 库中的所有模块 |
+| `lake env lean SBE/SBE_58.lean` | 在项目环境中单独检查 `SBE/SBE_58.lean` |
 
-After following the steps above, you can remove this section from the README file.
