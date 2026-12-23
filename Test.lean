@@ -14,3 +14,13 @@ theorem young2_inequality (a b theta : Real)
   nlinarith [sq_nonneg (theta * a - 1/2 * b)]
 
 #check young2_inequality
+
+def square (x : Real) : Real := x ^ 2
+theorem test_square (x : Real) :
+    square x - 2 * x + 1 >= 0 := by
+  unfold square
+  nlinarith [sq_nonneg (x - 1)]
+theorem test1_square (x : Real) :
+    square x + 2 * x + 1 >= 0 := by
+  unfold square
+  nlinarith [sq_nonneg (x + 1)]
